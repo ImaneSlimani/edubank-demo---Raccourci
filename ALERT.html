@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Message d'alerte</title>
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        background-color: #f2f2f2;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+        margin: 0;
+      }
+
+      .alert-box {
+        background-color: #ffdddd;
+        color: #a94442;
+        border: 1px solid #a94442;
+        padding: 20px 30px;
+        border-radius: 5px;
+        box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        text-align: center;
+        font-size: 18px;
+      }
+
+      .alert-box button {
+        margin-top: 15px;
+        padding: 10px 20px;
+        border: none;
+        background-color: #a94442;
+        color: white;
+        border-radius: 3px;
+        cursor: pointer;
+        font-size: 16px;
+      }
+
+      .alert-box button:hover {
+        background-color: #922d2d;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="alert-box">
+      ⚠️Vos informations ont été volées. Pour plus d’informations, vous recevrez
+      un message dans votre espace compte.
+      <br />
+<button onclick="closeAlert()">Fermer</button>
+
+<script>
+  function closeAlert() {
+    document.querySelector(".alert-box").style.display = "none";
+    
+    // Redirection vers une autre page
+    window.location.href = "index compte3.html";
+  }
+</script>
+  </body>
+</html>
